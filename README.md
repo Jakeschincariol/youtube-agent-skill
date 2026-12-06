@@ -47,6 +47,8 @@ Then spend ten minutes on [`templates/voice.md`](templates/voice.md). Copy it to
 my voice.md from these". Every skill reads that file. It matters more here than anywhere else,
 because you have to say the words out loud.
 
+**Channel reference:** [uady segaliya](https://youtube.com/@technogamer123-q3r?si=k8klCnKAlja5qLbW)
+
 ## The eleven
 
 | command | what it does |
