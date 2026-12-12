@@ -1,4 +1,4 @@
-# The YouTube agent skill
+# The YouTube agent s21kill
 
 Eleven Claude skills that run a YouTube channel. Free, MIT, no signup, no API key, nothing to
 connect.
