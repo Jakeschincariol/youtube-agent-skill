@@ -30,6 +30,9 @@ def load(path):
         return [(float(s["start"]), float(s["end"]), (s.get("text") or "").strip()) for s in segs]
     cues, cur = [], None
     for line in raw.splitlines():
+        if not line.strip():
+            cur = None  # a blank line ends the cue, so the next identifier or NOTE is not speech
+            continue
         m = re.match(r"\s*(\d[\d:.,]+)\s*-->\s*(\d[\d:.,]+)", line)
         if m:
             cur = [parse_ts(m.group(1)), parse_ts(m.group(2)), []]
